@@ -1,6 +1,6 @@
 from fastapi import APIRouter, HTTPException, Depends
 from motor.motor_asyncio import AsyncIOMotorDatabase
-from ..models.video_models import (
+from models.video_models import (
     VideoProject,
     GenerateVideoRequest,
     AnalyzePromptRequest,
@@ -8,9 +8,9 @@ from ..models.video_models import (
     SearchFootageRequest,
     Scene
 )
-from ..services.openai_tts_service import TTSService
-from ..services.gemini_image_service import GeminiImageService
-from ..services.pexels_service import PexelsService
+from services.openai_tts_service import TTSService
+from services.gemini_image_service import GeminiImageService
+from services.pexels_service import PexelsService
 import logging
 import os
 import base64
