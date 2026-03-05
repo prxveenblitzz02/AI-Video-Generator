@@ -1,0 +1,138 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "mission": "Create a 'Video Studio' that feels like a cockpit for creators. Dark, precise, and electric.",
+    "principles": [
+      "Fusion over Imitation: Mix 'Cinema' aesthetics with 'IDE' precision.",
+      "Emotion First: The UI should feel 'Powerful' and 'Limitless'.",
+      "Content is King: The video preview is the hero. Everything else frames it.",
+      "Contrast: Deep blacks vs. Electric Neons."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "heading": {
+        "family": "Outfit",
+        "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap",
+        "usage": "Headings, Hero Text, Section Titles",
+        "weights": ["300", "600", "800"]
+      },
+      "body": {
+        "family": "Manrope",
+        "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap",
+        "usage": "Body text, UI labels, Buttons",
+        "weights": ["400", "500"]
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap",
+        "usage": "Timecodes, Script Editor, Technical Data",
+        "weights": ["400"]
+      }
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-extrabold tracking-tight leading-none",
+      "h2": "text-3xl md:text-5xl font-bold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-normal",
+      "body": "text-base leading-relaxed text-muted-foreground",
+      "label": "text-xs font-medium uppercase tracking-widest text-muted-foreground",
+      "timecode": "font-mono text-sm tracking-wider"
+    }
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": "#050505",
+      "surface": "#121212",
+      "surface_highlight": "#1E1E1E",
+      "border": "#27272a",
+      "primary": "#6366f1",
+      "primary_hover": "#4f46e5",
+      "secondary": "#a855f7",
+      "accent": "#ec4899",
+      "text_main": "#ffffff",
+      "text_muted": "#a1a1aa",
+      "success": "#10b981",
+      "warning": "#f59e0b",
+      "error": "#ef4444"
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500",
+      "glass": "bg-black/40 backdrop-blur-xl border-white/10",
+      "glow": "shadow-[0_0_20px_rgba(99,102,241,0.5)]"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-12 md:gap-24",
+      "element_gap": "gap-4"
+    },
+    "grids": {
+      "landing": "grid grid-cols-1 md:grid-cols-12 gap-8",
+      "dashboard": "grid grid-cols-1 lg:grid-cols-12 gap-4 h-[calc(100vh-4rem)]",
+      "bento": "grid grid-cols-1 md:grid-cols-3 gap-4"
+    },
+    "radius": {
+      "default": "rounded-lg",
+      "button": "rounded-md",
+      "card": "rounded-xl",
+      "input": "rounded-md"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary_hover shadow-lg hover:shadow-primary/25 transition-all duration-300 font-medium px-6 py-3 rounded-md",
+      "secondary": "bg-surface border border-border hover:border-primary/50 text-white transition-all duration-300 px-6 py-3 rounded-md",
+      "ghost": "text-muted-foreground hover:text-white hover:bg-white/5 transition-colors px-4 py-2 rounded-md"
+    },
+    "cards": {
+      "base": "bg-surface border border-border/50 p-6 rounded-xl hover:border-primary/30 transition-colors duration-300",
+      "glass": "bg-black/60 backdrop-blur-md border border-white/10 p-6 rounded-xl"
+    },
+    "inputs": {
+      "base": "bg-black/50 border border-border focus:border-primary focus:ring-1 focus:ring-primary/50 text-white placeholder:text-muted-foreground rounded-md px-4 py-3 transition-all"
+    },
+    "timeline": {
+      "track": "bg-surface_highlight h-16 rounded-md border border-border/30 relative overflow-hidden",
+      "clip": "bg-primary/20 border border-primary/50 h-full rounded-sm absolute top-0 bottom-0 flex items-center justify-center text-xs text-primary-foreground truncate px-2",
+      "playhead": "w-0.5 bg-red-500 h-full absolute z-50 top-0 pointer-events-none shadow-[0_0_10px_rgba(239,68,68,0.8)]"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1764258559704-0b7f0f02cae0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjB3YXZlJTIwdGVjaG5vbG9neSUyMHB1cnBsZSUyMGJsdWUlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3Mjc0ODU0OXww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract purple neon streaks for hero background"
+      },
+      {
+        "category": "creator_showcase",
+        "url": "https://images.unsplash.com/photo-1765539160785-e7953620488f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHw0fHxjaW5lbWF0aWMlMjBmaWxtbWFrZXIlMjBlZGl0aW5nJTIwdmlkZW8lMjBkYXJrJTIwc3R1ZGlvfGVufDB8fHx8MTc3Mjc0ODU0NHww&ixlib=rb-4.1.0&q=85",
+        "description": "Man editing video in neon studio"
+      },
+      {
+        "category": "feature_texture",
+        "url": "https://images.unsplash.com/photo-1762281429401-3bd99b5e4e7d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGRpZ2l0YWwlMjB3YXZlJTIwdGVjaG5vbG9neSUyMHB1cnBsZSUyMGJsdWUlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3Mjc0ODU0OXww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract purple wavy lines for feature sections"
+      }
+    ],
+    "icons": "Use 'lucide-react' for all UI icons. Use 'Play', 'Pause', 'Scissors', 'Wand2' (for AI), 'Download', 'Settings', 'Layers'."
+  },
+  "motion": {
+    "transitions": "transition-all duration-300 ease-out",
+    "hover_lift": "hover:-translate-y-1 hover:shadow-lg",
+    "fade_in": "animate-in fade-in duration-500 slide-in-from-bottom-4",
+    "pulse": "animate-pulse"
+  },
+  "universal_guidelines": [
+    "Use 'sonner' for toasts.",
+    "Do NOT use gradients for text unless it's a very large headline.",
+    "Ensure all interactive elements have 'data-testid'.",
+    "Use 'dark' mode by default for the entire app.",
+    "Avoid 'Inter' font for headings. Use 'Outfit'.",
+    "Timeline must scroll horizontally.",
+    "Video Player must maintain 16:9 aspect ratio by default."
+  ],
+  "instructions_to_main_agent": "1. Install fonts in index.css. 2. Configure tailwind.config.js with the 'Obsidian' palette. 3. Build the 'Dashboard' layout first as it is the core value. 4. Use the 'Tetris' grid for the Landing Page."
+}
